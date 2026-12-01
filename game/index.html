@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewrack — a castaway's day and night</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #06080f; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; image-rendering: auto; cursor: crosshair; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1280" height="720" aria-label="Tidewrack: survive the island's days and nights"></canvas>
+<!-- classic scripts only, in dependency order. No modules, no network. -->
+<script src="./src/tw_config.js"></script>
+<script src="./src/tw_world.js"></script>
+<script src="./src/tw_entities.js"></script>
+<script src="./src/tw_actions.js"></script>
+<script src="./src/tw_render.js"></script>
+<script src="./src/tw_shots.js"></script>
+<script src="./src/tw_main.js"></script>
+</body>
+</html>
